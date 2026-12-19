@@ -10,7 +10,7 @@ STM32F103C8 + FreeRTOS (CMSIS-RTOS2) 的六路舵机机械臂控制工程，以�
 | `MDK-ARM/research1.uvprojx` | research1 的 Keil 工程（ARMCC V5.06, C99） |
 | `workmain/` | 自定义控制器桥接板工程（USART2 ASCII 输入 → 16 字节二进制帧输出） |
 | `workmain/MDK-ARM/workmain.uvprojx` | workmain 的 Keil 工程 |
-| `建模/`、`MG996R舵机/` | SolidWorks 机械臂模型与舵机模型（参考） |
+| `建模/` | SolidWorks 机械臂模型（参考） |
 | `research1.ioc` / `workmain/workmain.ioc` | CubeMX 配置文件 |
 
 ## 硬件接线（research1）
