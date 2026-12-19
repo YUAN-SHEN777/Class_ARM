@@ -1,0 +1,27 @@
+# ===== Keil MDK build outputs (research1) =====
+MDK-ARM/research1/
+MDK-ARM/startup_stm32f103xb.lst
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.map
+*.sct
+*.lnp
+*.htm
+*.dep
+ExtDll.iex
+
+# ===== Keil MDK build outputs (workmain) =====
+workmain/MDK-ARM/workmain/
+workmain/MDK-ARM/startup_stm32f103xb.lst
+
+# ===== Per-user Keil UI layout =====
+*.uvguix.*
+workmain/*.uvguix.*
+
+# ===== OS / editor =====
+.DS_Store
+Thumbs.db
